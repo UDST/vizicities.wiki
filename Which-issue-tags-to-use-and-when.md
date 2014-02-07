@@ -2,6 +2,8 @@ Without tags, issues will get lost. With too many tags, issues will get confused
 
 ## Tags
 
+Here is a list of each tag and when it should be used. Bear in mind that you can use more than one tag if necessary, for example when creating an issue that is both a change and a performance fix.
+
 ### Bug
 For issues that refer to a broken implementation, or unexpected behaviour. For example, an application crash due to badly formatted data.
 
