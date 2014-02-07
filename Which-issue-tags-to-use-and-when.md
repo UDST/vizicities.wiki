@@ -1,5 +1,3 @@
-# Which issue tags to use and when
-
 Without tags, issues will get lost. With too many tags, issues will get confused. Pick the right tags, as few as possible, and you'll be sure that issue will get looked at.
 
 ## Tags
