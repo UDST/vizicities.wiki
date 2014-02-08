@@ -17,6 +17,7 @@ http://www.osmgb.org.uk/ogc/wfs?SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYP
 ```
 http://overpass-api.de/api/interpreter?data=[out:json];(way[%22building%22](51.51,-0.03,51.5175,-0.015);node(w);way[%22building:part%22=%22yes%22](51.51,-0.03,51.5175,-0.015);node(w);relation[%22building%22](51.51,-0.03,51.5175,-0.015);way(r);node(w););out;
 ```
+* The [Overpass](https://github.com/kekscom/osmbuildings/blob/b582fa44112db8da5e119a6f9ac545f56b2c8963/src/import/OSMXAPI.js) and [GeoJSON](https://github.com/kekscom/osmbuildings/blob/b582fa44112db8da5e119a6f9ac545f56b2c8963/src/import/GeoJSON.js) import scripts for OSM Buildings are useful
 * [TileStache: Generate [Topo|Geo]JSON Vector Tiles](http://mattmakesmaps.com/blog/2013/10/09/tilestache-rendering-topojson/)
 * [Mapbox vector tiles](https://www.mapbox.com/blog/vector-tiles/)
 * Michael Migurski's [vector tile service](http://openstreetmap.us/~migurski/vector-datasource/)
