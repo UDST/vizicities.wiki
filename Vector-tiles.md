@@ -2,6 +2,7 @@ Notes and resources for implementing vector tiles:
 
 * [Tracking issue](https://github.com/robhawkes/vizicities/issues/20)
 * [Vector tile implementation in F4](https://github.com/robhawkes/vizicities/wiki/Vector-tiles-in-F4)
+* [OpenStreetMap wiki on vector tiles](http://wiki.openstreetmap.org/wiki/Vector_tiles)
 * [Filtering WFS](http://docs.geoserver.org/latest/en/user/styling/sld-reference/filters.html)
 * [OSM-GB WFS vector endpoint for OSM](http://www.osmgb.org.uk/osm-gb-wiki/index.php/WFS)
  * Only retrieving buildings within bounding box:
