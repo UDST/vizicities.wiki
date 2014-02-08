@@ -15,3 +15,4 @@ http://www.osmgb.org.uk/ogc/wfs?SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYP
 * [Mapbox vector tiles](https://www.mapbox.com/blog/vector-tiles/)
 * Michael Migurski's [vector tile service](http://openstreetmap.us/~migurski/vector-datasource/)
  * [Adapting d3.geo.tile to show OpenStreetMap vector tiles](http://bl.ocks.org/mbostock/5593150)
+ * [TopoJSON vector maps from OSM](http://bl.ocks.org/NelsonMinar/5851197)
