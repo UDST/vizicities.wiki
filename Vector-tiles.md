@@ -9,3 +9,5 @@ Notes and resources for implementing vector tiles:
 http://www.osmgb.org.uk/ogc/wfs?SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYPENAME=OSM-GB-Vector:Polygons27700&SRSNAME=EPSG:27700&outputFormat=json&Filter=<Filter> <And><BBOX><Box srsName='EPSG:27700'><coordinates>447901.707808,337571.014355 453015.418400,341833.260141</coordinates></Box></BBOX> <Not><PropertyIsNull><PropertyName>building</PropertyName></PropertyIsNull></Not></And></Filter>
 ```
 * [OSM-GB WFS vector endpoint for Ordnance Survey](http://www.osmgb.org.uk/osm-gb-wiki/index.php/WFS_for_VMD)
+* [Overpass API for OSM](http://wiki.openstreetmap.org/wiki/Overpass_API)
+* [TileStache: Generate [Topo|Geo]JSON Vector Tiles](http://mattmakesmaps.com/blog/2013/10/09/tilestache-rendering-topojson/)
