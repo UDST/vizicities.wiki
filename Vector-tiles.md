@@ -5,5 +5,7 @@ Notes and resources for implementing vector tiles:
 * [Filtering WFS](http://docs.geoserver.org/latest/en/user/styling/sld-reference/filters.html)
 * [OSM-GB WFS vector endpoint for OSM](http://www.osmgb.org.uk/osm-gb-wiki/index.php/WFS)
  * Only retrieving buildings within bounding box
- * ```http://www.osmgb.org.uk/ogc/wfs?SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYPENAME=OSM-GB-Vector:Polygons27700&SRSNAME=EPSG:27700&outputFormat=json&Filter=<Filter> <And><BBOX><Box srsName='EPSG:27700'><coordinates>447901.707808,337571.014355 453015.418400,341833.260141</coordinates></Box></BBOX> <Not><PropertyIsNull><PropertyName>building</PropertyName></PropertyIsNull></Not></And></Filter>```
+```
+http://www.osmgb.org.uk/ogc/wfs?SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYPENAME=OSM-GB-Vector:Polygons27700&SRSNAME=EPSG:27700&outputFormat=json&Filter=<Filter> <And><BBOX><Box srsName='EPSG:27700'><coordinates>447901.707808,337571.014355 453015.418400,341833.260141</coordinates></Box></BBOX> <Not><PropertyIsNull><PropertyName>building</PropertyName></PropertyIsNull></Not></And></Filter>
+```
 * [OSM-GB WFS vector endpoint for Ordnance Survey](http://www.osmgb.org.uk/osm-gb-wiki/index.php/WFS_for_VMD)
