@@ -11,9 +11,11 @@ http://www.osmgb.org.uk/ogc/wfs?SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYP
 ```
 * [OSM-GB WFS vector endpoint for Ordnance Survey](http://www.osmgb.org.uk/osm-gb-wiki/index.php/WFS_for_VMD)
 * [Overpass API for OSM](http://wiki.openstreetmap.org/wiki/Overpass_API)
+ * [Run and output Overpass API queries in the browser](http://overpass-turbo.eu)
 * [TileStache: Generate [Topo|Geo]JSON Vector Tiles](http://mattmakesmaps.com/blog/2013/10/09/tilestache-rendering-topojson/)
 * [Mapbox vector tiles](https://www.mapbox.com/blog/vector-tiles/)
 * Michael Migurski's [vector tile service](http://openstreetmap.us/~migurski/vector-datasource/)
  * [Adapting d3.geo.tile to show OpenStreetMap vector tiles](http://bl.ocks.org/mbostock/5593150)
  * [TopoJSON vector maps from OSM](http://bl.ocks.org/NelsonMinar/5851197)
 * [Tutorial project demonstrating making a web map with vector tiles](https://github.com/NelsonMinar/vector-river-map)
+* [Converts OSM data to GeoJSON](https://github.com/tyrasd/osmtogeojson)
