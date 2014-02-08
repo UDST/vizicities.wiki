@@ -7,6 +7,9 @@ Here is a list of each tag and when it should be used. Bear in mind that you can
 ### Bug
 For issues that refer to a broken implementation, or unexpected behaviour. For example, an application crash due to badly formatted data.
 
+### Tracking
+For issues that are used to track smaller tasks. For example, an "Add roads" issue that's used to track all the smaller issues (tasks) needed to implement roads.
+
 ### Feature
 For issues that refer to a new feature, one that doesn't yet exist. For example, adding roads.
 
