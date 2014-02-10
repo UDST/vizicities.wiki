@@ -16,7 +16,8 @@ Tags: terrain, height-map, depth, elevation
 
 ### Map texture on ground / terrain
 Tags: texture, material, terrain, tile
-* You need a lot of 256x256 images to cover the visible ground
+* Tiles (like Google Maps) or a single large texture of the area?
+ * You need a lot of 256x256 images to cover the visible ground
  * Is there a better approach?
 * Need to work out how to keep quality at zoom
 * [Textural terrains with three.js](http://blog.thematicmapping.org/2013/10/textural-terrains-with-threejs.html)
