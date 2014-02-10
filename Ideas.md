@@ -1,0 +1,10 @@
+Ideas and thoughts that aren't quite ready for turning into issues.
+
+### Outline object edges
+Tags: wireframe, outline, edge
+* [Add "crease edge"+"outline" detection shader](https://github.com/kaosat-dev/CoffeeSCad/issues/61)
+* [Outline effect](http://stemkoski.github.io/Three.js/Outline.html)
+* [Drawing mesh outlines](https://github.com/mrdoob/three.js/issues/2028)
+* [Outline rendering of transparent cylinders](http://stackoverflow.com/questions/13785114/outline-rendering-of-transparent-cylinders)
+* [How to make a contrast sphere?](http://stackoverflow.com/questions/17028158/three-js-how-to-make-a-contrast-sphere)
+* [ThreeJS object outlines and masking](http://stackoverflow.com/questions/18408936/threejs-object-outlines-and-masking)
