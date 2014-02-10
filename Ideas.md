@@ -8,3 +8,12 @@ Tags: wireframe, outline, edge
 * [Outline rendering of transparent cylinders](http://stackoverflow.com/questions/13785114/outline-rendering-of-transparent-cylinders)
 * [How to make a contrast sphere?](http://stackoverflow.com/questions/17028158/three-js-how-to-make-a-contrast-sphere)
 * [ThreeJS object outlines and masking](http://stackoverflow.com/questions/18408936/threejs-object-outlines-and-masking)
+
+### Height-based 3D terrain
+Tags: terrain, height-map, depth, elevation
+* [Terrain building with three.js](http://blog.thematicmapping.org/2013/10/terrain-building-with-threejs.html)
+* [Textural terrains with three.js](http://blog.thematicmapping.org/2013/10/textural-terrains-with-threejs.html)
+
+### Map texture on ground / terrain
+Tags: texture, material, terrain, tile
+* [Textural terrains with three.js](http://blog.thematicmapping.org/2013/10/textural-terrains-with-threejs.html)
