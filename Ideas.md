@@ -21,3 +21,6 @@ Tags: texture, material, terrain, tile
  * Is there a better approach?
 * Need to work out how to keep quality at zoom
 * [Textural terrains with three.js](http://blog.thematicmapping.org/2013/10/textural-terrains-with-threejs.html)
+* [OpenScienceMap uses vector tiles as map textures](http://www.opensciencemap.org/map/#scale=18,rot=303,tilt=36,lat=51.496,lon=-0.116)
+ * Super crisp and loads fast
+ * How are they doing this?
