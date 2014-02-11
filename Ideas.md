@@ -27,3 +27,6 @@ Tags: texture, material, terrain, tile
 * Rendering vector data to (large?) canvas tiles
  * [Vector tiles on OSM](http://wiki.openstreetmap.org/wiki/Vector_tiles)
  * [Rendering styles for OSM](http://wiki.openstreetmap.org/wiki/Rendering)
+* [Mike Bostock's vector tiles in D3](http://bl.ocks.org/mbostock/5593150)
+* [Render Vector HTML5 maps using CartoDB and Carto as styling language, on top of ModestMaps](https://github.com/Vizzuality/VECNIK)
+* [Mike Migurski's vector Mapnik tiles](http://openstreetmap.us/~migurski/vector-datasource/)
