@@ -24,3 +24,6 @@ Tags: texture, material, terrain, tile
 * [OpenScienceMap uses vector tiles as map textures](http://www.opensciencemap.org/map/#scale=18,rot=303,tilt=36,lat=51.496,lon=-0.116)
  * Super crisp and loads fast
  * How are they doing this?
+* Rendering vector data to (large?) canvas tiles
+ * [Vector tiles on OSM](http://wiki.openstreetmap.org/wiki/Vector_tiles)
+ * [Rendering styles for OSM](http://wiki.openstreetmap.org/wiki/Rendering)
