@@ -31,3 +31,6 @@ Tags: texture, material, terrain, tile
 * [Render Vector HTML5 maps using CartoDB and Carto as styling language, on top of ModestMaps](https://github.com/Vizzuality/VECNIK)
 * [Mike Migurski's vector Mapnik tiles](http://openstreetmap.us/~migurski/vector-datasource/)
 * [Rendering vector data to canvas using Kothic JS](https://github.com/kothic/kothic-js)
+
+### Simplify vector outlines on the fly
+* [Using something like simplify.js](http://mourner.github.io/simplify-js/)
