@@ -1,1 +1,1 @@
-Welcome to the vizicities wiki!
+Welcome to the ViziCities wiki!
